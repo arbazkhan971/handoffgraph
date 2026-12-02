@@ -17,7 +17,7 @@
   "devDependencies": {
     "@types/node": "^24.13.3",
     "playwright": "^1.62.1",
-    "tar": "^7.5.22",
+    "tar": "^8.0.2",
     "tsx": "^4.23.13",
     "typescript": "~6.0.2",
     "vitest": "^4.0.14",
